@@ -1,0 +1,56 @@
+.env
+.env.*
+*.env
+
+
+node_modules/
+
+
+dist/
+build/
+out/
+
+
+typeorm-metadata.json
+*.sqlite
+*.db
+
+
+*.sql
+*.dump
+*.backup
+
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+
+coverage/
+.nyc_output/
+
+.vscode/
+.idea/
+*.swp
+
+.DS_Store
+Thumbs.db
+
+.tmp/
+.cache/
+[INFO] 13:19:56 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 6.0.2)
+Compilation error in D:\Projects\finance-backend\src\app.ts
+Error: Must use import to load ES Module: D:\Projects\finance-backend\src\app.ts
+    at Object.<anonymous> (D:\Projects\finance-backend\src\app.ts:1:7)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1761:14)
+    at Module._compile (D:\Projects\finance-backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\DHANNJ~1\AppData\Local\Temp\ts-node-dev-hook-7348503664073394.js:69:33)
+    at node:internal/modules/cjs/loader:1893:10
+    at require.extensions..jsx.require.extensions..js (C:\Users\DHANNJ~1\AppData\Local\Temp\ts-node-dev-hook-7348503664073394.js:114:20)
+    at require.extensions.<computed> (C:\Users\DHANNJ~1\AppData\Local\Temp\ts-node-dev-hook-7348503664073394.js:71:20)
+    at Object.nodeDevHook [as .ts] (D:\Projects\finance-backend\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+[ERROR] 13:19:57 Error: Must use import to load ES Module: D:\Projects\finance-backend\src\app.ts
